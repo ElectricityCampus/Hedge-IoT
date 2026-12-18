@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Energy monitoring | HEDGE-IoT | Electricity Campus</title>
+    <meta name="description" content="How the HEDGE-IoT Dutch pilot brings energy readings from across Electricity Campus into a shared view.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="project-logo" href="https://hedgeiot.eu/" aria-label="HEDGE-IoT European project">
+          <img alt="HEDGE-IoT logo" src="assets/hedge-iot-logo.png">
+        </a>
+        <a class="brand" href="../index.html" aria-label="Electricity Campus project overview">
+          Electricity Campus
+          <small>HEDGE-IoT / Dutch pilot</small>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="index.html#pilot">The pilot</a>
+          <a href="index.html#architecture">Architecture</a>
+          <a href="index.html#usecases">Use cases</a>
+          <a href="index.html#resources">Resources</a>
+          <a href="https://github.com/ElectricityCampus/Hedge-IoT">GitHub ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <nav class="project-breadcrumb" aria-label="Breadcrumb">
+      <div class="wrap">
+        <a href="index.html">HEDGE-IoT</a>
+        <span aria-hidden="true">/</span>
+        <a href="index.html#usecases">Use cases</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Energy monitoring</span>
+      </div>
+    </nav>
+
+    <main>
+      <div class="hero use-case-hero">
+        <div class="wrap">
+          <h1>Energy monitoring</h1>
+          <p>See where and when electricity is used across Electricity Campus.</p>
+        </div>
+      </div>
+
+      <section aria-labelledby="pilot-monitoring">
+        <div class="wrap">
+          <h2 id="pilot-monitoring">From meter readings to a campus view</h2>
+          <p class="lead">
+            The Dutch pilot has gathered <strong>almost 1.5 million data points</strong> from campus energy assets so far,
+            bringing current and historical energy use into a shared view.
+            An early dashboard showed where meters were located and let users inspect their readings.
+          </p>
+          <p class="lead">
+            The pilot uses SAREF to give readings from different systems a common meaning.
+            That makes it easier to compare buildings over time and investigate where a peak in demand comes from.
+          </p>
+          <a class="use-case-link" href="https://www.knowledge-engine.eu/blog/hedge-iot-general-assembly/">Read about the Electricity Campus demo ↗</a>
+        </div>
+      </section>
+
+      <section class="white" aria-labelledby="dashboard-examples">
+        <div class="wrap">
+          <h2 id="dashboard-examples">Energy Islands at Electricity Campus</h2>
+          <p class="lead">
+            CGI originally developed Energy Islands for earlier MVP projects as a cloud platform for securely storing and visualizing energy data.
+            It brings different dashboards and data streams together, so Electricity Campus can view building power, energy by source, and EV charger status and usage side by side.
+          </p>
+          <a class="use-case-link" href="https://www.cgi.com/sites/default/files/2021-10/cgi-betrokken-bij-de-energietransitie-factsheet.pdf" hreflang="nl">Read more in CGI’s Energy Islands factsheet (PDF, Dutch) ↗</a>
+          <div class="dashboard-examples">
+            <figure class="dashboard-example">
+              <a href="assets/EI-buildings-anonymized.png" aria-label="View the full-size building energy dashboard image">
+                <img
+                  src="assets/EI-buildings-anonymized.png"
+                  alt="Energy Islands dashboard showing building power over time, average and peak power by building, and energy by source"
+                  width="1737"
+                  height="905"
+                  loading="lazy"
+                >
+              </a>
+              <figcaption>
+                <strong>Building energy use</strong>
+                <p>Edited to anonymize building labels. The chart details are illustrative.</p>
+              </figcaption>
+            </figure>
+            <figure class="dashboard-example">
+              <a href="assets/EI-charging.png" aria-label="View the full-size EV charging dashboard screenshot">
+                <img
+                  src="assets/EI-charging.png"
+                  alt="Energy Islands EV charging dashboard showing charger status, maximum current, and energy use over time"
+                  width="1857"
+                  height="938"
+                  loading="lazy"
+                >
+              </a>
+              <figcaption>
+                <strong>EV charging</strong>
+                <p>Charger availability, maximum current, and energy use by charge point.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div>
+          <strong>Electricity Campus · HEDGE-IoT Dutch pilot</strong><br>
+          Electricity Campus, The Netherlands
+        </div>
+        <a href="index.html#usecases">← Back to use cases</a>
+      </div>
+    </footer>
+  </body>
+</html>

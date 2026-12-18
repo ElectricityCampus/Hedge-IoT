@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 440">
+  <style>
+    .pulse {
+      animation: pulse 3s infinite;
+    }
+
+    @keyframes pulse {
+      50% { opacity: .45; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; }
+    }
+  </style>
+  <defs>
+    <pattern height="28" id="grid" patternUnits="userSpaceOnUse" width="28">
+      <path d="M28 0H0V28" fill="none" stroke="#355b79" stroke-width=".6" />
+    </pattern>
+  </defs>
+  <rect fill="url(#grid)" height="440" rx="20" width="550" />
+  <g fill="none" stroke="#a2a2a2" stroke-width="2">
+    <path d="M275 220L105 95M275 220L445 95M275 220L85 335M275 220L465 335M275 220V388" stroke-dasharray="5 7" />
+  </g>
+  <g fill="#244b70" stroke="#6ba5b3" stroke-width="1.5">
+    <rect height="110" rx="12" width="140" x="35" y="40" />
+    <rect height="110" rx="12" width="140" x="375" y="40" />
+    <rect height="110" rx="12" width="140" x="15" y="280" />
+    <rect height="110" rx="12" width="140" x="395" y="280" />
+    <rect height="65" rx="12" width="140" x="205" y="355" />
+  </g>
+  <g fill="none" stroke="#f7ce40" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
+    <path d="M76 83h58l10 27H66z M85 83l-5 27m25-27v27m19-27 5 27M71 96h68M105 110v12m-16 0h32" />
+    <path d="M424 113V72h42v41m-49 0h56M435 83h4m12 0h4m-20 12h4m12 0h4m-14 18v-9h9v9" />
+    <rect height="29" rx="4" width="53" x="57" y="310" />
+    <path d="M110 319h7v11h-7M84 314l-8 12h12l-8 9" />
+    <path d="M442 337v-28h29v28m-36 0h44m-27-19h9m10 3c16 0 13 14 23 14v-19m-4 0v-7m8 7v-7" />
+  </g>
+  <circle cx="275" cy="220" fill="none" r="100" stroke="#6ba5b3" stroke-dasharray="3 7" />
+  <circle cx="275" cy="220" fill="#f7ce40" r="79" />
+  <g fill="#19375f" font-family="system-ui" text-anchor="middle">
+    <text font-size="19" font-weight="800" x="275" y="208">Semantic</text>
+    <text font-size="19" font-weight="800" x="275" y="232">integration</text>
+    <text font-size="11" x="275" y="251">OPEN STANDARDS</text>
+  </g>
+  <g fill="#f5f5f5" font-family="system-ui" font-size="14" text-anchor="middle">
+    <text x="105" y="137">Solar PV</text>
+    <text x="445" y="137">Buildings</text>
+    <text x="85" y="369">Battery</text>
+    <text x="465" y="369">EV charging</text>
+    <text x="275" y="394">Local grid</text>
+  </g>
+  <g class="pulse" fill="#f7ce40">
+    <circle cx="190" cy="157" r="4" />
+    <circle cx="360" cy="157" r="4" />
+    <circle cx="174" cy="281" r="4" />
+    <circle cx="376" cy="281" r="4" />
+  </g>
+</svg>
